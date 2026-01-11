@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data/artifacts
+.tmp/
+data/
+models/
+*.pth
+*.pt
+*.pkl
+
+# OS/editor
+.DS_Store
